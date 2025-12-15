@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  /* Nature Green Palette */
+  --color-primary: #2d6a4f;    /* Deep Forest Green */
+  --color-secondary: #40916c;  /* Lush Green */
+  --color-accent: #d8f3dc;     /* Pale Mint */
+  --color-background: #f0fff4; /* Very Light Green/White */
+  --color-text-main: #1b4332;  /* Dark Green Text */
+  --color-text-light: #ffffff; /* White Text */
+  
+  --background: var(--color-background);
+  --foreground: var(--color-text-main);
+  
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+  --color-accent: var(--color-accent);
+  --color-background: var(--color-background);
+  --color-text-main: var(--color-text-main);
+  --color-text-light: var(--color-text-light);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Utility for glassmorphism if needed later */
+.glass {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
